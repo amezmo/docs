@@ -8,7 +8,9 @@ Amezmo defines a release "Rollback" as changing the active release to a previous
 your current release to a previous release does not trigger a new deployment. A rollback is an atomic operation.
 Your web application will begin serving files from your previous release immediately. Your workers are also
 reloaded after your symbolic link is updated. See below for the list of hooks Amezmo will look for when you execute
-a rollback operation.
+a rollback operation. A rollback keeps the storage links the release was
+deployed with, as [Automatic Persistent Storage](../storage/automatic-persistent-storage.md)
+describes.
 
 
 ## Hooks

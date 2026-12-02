@@ -13,6 +13,12 @@ You link the storage directory into your application from a
 before it swaps in the new release. The scripts below link your framework's
 storage path to `/webroot/storage`.
 
+> [!TIP]
+> For Laravel, Laravel Octane, WordPress, Craft CMS, Drupal, and Bedrock, the
+> [Automatic Persistent Storage](../storage/automatic-persistent-storage.md)
+> setting creates these links on each deploy without a hook. It runs after
+> `before.deploy` and replaces any links your hook made at the same paths.
+
 ## Laravel
 
 The demo application includes a `before.deploy` script that links the Laravel

@@ -11,7 +11,7 @@ your automatic deployments.
 4. In the horizontal tab navigation menu, choose the **Deployments** tab.
 5. Scroll down to the **Settings** section.
 6. Find the "Composer packages" switch.
-    ![Deployments Settings section with the Composer packages switch](https://s3.us-east-2.amazonaws.com/static.amezmo.net/composer-settings-switch.png){.img-enlargable}
+    ![Deployments Settings section with the Composer packages switch.](https://cdn2.amezmo.net/assets/docs/composer-settings-switch.png){width=2314 height=134}
 7. Click the **Settings** button on the far right
 8. Choose your desired Composer version from the dropdown
 9. Click **Save**

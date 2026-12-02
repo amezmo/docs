@@ -37,6 +37,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Check that all Markdown images use absolute URLs
         run: python3 .github/scripts/check_image_paths.py
+      - name: Check image alt text and titles
+        run: python3 .github/scripts/check_image_alt.py
 
   backlinks:
     name: Backlinks (warn-only)

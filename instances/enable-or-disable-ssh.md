@@ -7,7 +7,7 @@ requests.
 Once SSH is on, see [connecting over SSH](ssh.md) for the login command and SSH File Transfer Protocol
 (<abbr title="SSH File Transfer Protocol">SFTP</abbr>) details.
 
-![Instance Overview tab showing the SSH access toggle and the list of added public keys.](https://s3.us-east-2.amazonaws.com/static.amezmo.net/SSHKeyList.png){.img-enlargable}
+![Instance Overview tab showing the SSH access toggle and the list of added public keys.](https://cdn2.amezmo.net/assets/docs/SSHKeyList.png){width=2048 height=1280}
 
 ## SSH Port
 
@@ -21,7 +21,7 @@ view your SSH port, go to Overview, then Server Details, then SSH Port.
 Add a public key from the Add public key button. In the modal, give your key a
 name and paste the public key into the text area.
 
-![Add public key modal with fields for a key name and the public key text.](https://s3.us-east-2.amazonaws.com/static.amezmo.net/SSHKeyForm.png){.img-enlargable}
+![Add public key modal with fields for a key name and the public key text.](https://cdn2.amezmo.net/assets/docs/SSHKeyForm.png){width=2048 height=1280}
 
 ## Limits
 

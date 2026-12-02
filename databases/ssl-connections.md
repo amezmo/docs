@@ -14,7 +14,7 @@ the instance is terminated. Adding or removing trusted IP addresses won't change
 ## SSL Certificate Files
 Get your SSL certificate files by going to Database Settings.
 
-![Image of Database > Settings](https://s3.us-east-2.amazonaws.com/static.amezmo.net/cert-files.png){.img-enlargable}
+![Database Settings page listing the SSL client files ca.pem, client-cert.pem, and client-key.pem.](https://cdn2.amezmo.net/assets/docs/cert-files.png){width=2018 height=1630}
 
 ## Resources
 - **Video** [How to Connect to MySQL remotely with SSL](https://www.youtube.com/watch?v=EyRZ-fjLxIA)

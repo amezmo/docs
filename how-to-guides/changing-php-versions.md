@@ -15,7 +15,7 @@ PHP version restarts the instance.
 7. Choose a PHP version
 8. Click "Change PHP version"
 
-![Change PHP version dialog with the PHP version selector](https://s3.us-east-2.amazonaws.com/static.amezmo.net/change-php-version.png){.img-enlargable}
+![Change PHP version dialog with the PHP version selector.](https://cdn2.amezmo.net/assets/docs/change-php-version.png){width=1234 height=912}
 
 
 ## See also
