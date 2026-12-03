@@ -21,7 +21,7 @@ $ ssh -i <path to your private key> -p $PORT deployer@$DOMAIN.lb2.amezmo.co
 ## SFTP Command
 
 Transfer files to and from your instance over SSH File Transfer Protocol
-(<abbr title="SSH File Transfer Protocol">SFTP</abbr>).
+(SFTP).
 
 {title="SFTP command"}
 ```bash

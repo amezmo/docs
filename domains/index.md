@@ -41,6 +41,13 @@ instance. Both domains have to be added and validated first.
 A [domain rule](rules.md) attaches an action to a path on a validated domain,
 such as marking a path for WebSocket connections.
 
+### Domains Moved Off Amezmo
+
+Amezmo
+[deletes a domain that no longer points at your instance](moved-domains.md)
+after a 30-day grace period and stops renewing its certificate. You can add
+the domain again after you point it back.
+
 ## Validating a Domain
 
 After you add a domain, Amezmo checks that it points at your instance before it
@@ -52,7 +59,7 @@ minutes.
 Point your domain at your instance with one of these records:
 
 - An A record to your instance's public IP address.
-- A Canonical Name (<abbr title="Canonical Name">CNAME</abbr>) record to your [development subdomain](development-subdomain.md).
+- A Canonical Name (CNAME) record to your [development subdomain](development-subdomain.md).
 
 The Domains tab shows the exact IP address and subdomain to use. A root domain
 usually can't use a CNAME, so use the A record for the root and a CNAME for

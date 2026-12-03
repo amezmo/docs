@@ -12,7 +12,7 @@ branch is used for [automatic deployments](../deployments/index.md).
 5. Find the **Git repository details** island and click the more options menu (**⋯**), then **Change repository**
 6. Edit the "Automatic deployment branch" form field in the modal and confirm by clicking Save.
 
-![Change repository modal with the Automatic deployment branch field](https://s3.us-east-2.amazonaws.com/static.amezmo.net/change-automatic-deployment-branch.png){.img-enlargable}
+![Change repository modal with the Automatic deployment branch field.](https://cdn2.amezmo.net/assets/docs/change-automatic-deployment-branch.png){width=1232 height=1312}
 
 
 After making changes to your Git repository settings, a new deployment will begin.

@@ -12,7 +12,7 @@ scratch on every deployment.
 4. In the horizontal tab navigation menu, choose the **Deployments** tab.
 5. Scroll down to the **Settings** section.
 6. Find the NPM toggle switch.
-    ![Deployments Settings section with the NPM package caching toggle switch](https://s3.us-east-2.amazonaws.com/static.amezmo.net/npm-caching.png){.img-enlargable}
+    ![Deployments Settings section with the NPM package caching toggle switch.](https://cdn2.amezmo.net/assets/docs/npm-caching.png){width=1310 height=124}
 7. Click the switch
 
 After turning off NPM package caching, your next deployment will not use the cached

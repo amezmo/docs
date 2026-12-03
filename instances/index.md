@@ -81,7 +81,7 @@ or seems to stall.
 - Nginx
 - Redis
 - Node.js, [NPM](../npm/index.md) and Yarn
-- Optimized PHP-<abbr title="FastCGI Process Manager">FPM</abbr> (FastCGI Process Manager)
+- Optimized PHP-FPM (FastCGI Process Manager)
 - Composer and [Composer 2](../php/composer.md)
 - [Development subdomain](../domains/development-subdomain.md)
 - Staging environments
