@@ -20,9 +20,6 @@ inside your instance to implement atomic deployments and to separate staging and
 Throughout this documentation,
 we refer to the "current release directory" as the directory that was created as a result of a successful deployment.
 
-<details>
-<summary>Example /webroot directory layout</summary>
-
 {title="/webroot directory layout"}
 ```bash
 /webroot
@@ -35,8 +32,6 @@ we refer to the "current release directory" as the directory that was created as
     |-------deployment_${sequence_number}.${short_commit_id}
     |-------deployment_${sequence_number}.${short_commit_id}
 ```
-
-</details>
 
 ## Successful deployments
 

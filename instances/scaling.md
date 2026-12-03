@@ -22,26 +22,17 @@ Click the blue "Upgrade/Downgrade Instance"  button, and your instance will be q
 
 ## FAQ
 
-<details>
-<summary>Will I be charged for upgrading?</summary>
+### Will I Be Charged for Upgrading?
 
 If your instance is upgraded to a higher tier, you will be charged the price difference between your current instance,
 and your new instance price.
 
-</details>
-
-<details>
-<summary>How long does it take to upgrade/downgrade?</summary>
+### How Long Does It Take to Upgrade or Downgrade?
 
 Upgrading or downgrading your instance happens asynchronously. Your upgrade request will be queued as a job to the Amezmo
 worker process, which will then handle the instance resize.
 
-</details>
-
-<details>
-<summary>Will upgrading to a bigger server configuration require downtime?</summary>
+### Will Upgrading to a Bigger Server Configuration Require Downtime?
 
 In some cases, yes, but Amezmo will prompt you with a confirmation if downtime will be required. A small amount of downtime
 is required if the instance is being changed to a smaller instance type.
-
-</details>
