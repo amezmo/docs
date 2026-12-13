@@ -1,4 +1,4 @@
-# Setting up the storage directory
+# Setting Up the Storage Directory
 
 {.lead}
 The **persistent storage directory** holds files that must survive deployments,
@@ -12,6 +12,12 @@ You link the storage directory into your application from a
 [before.deploy](../deployments/hooks/before-deploy.md) hook, which Amezmo runs
 before it swaps in the new release. The scripts below link your framework's
 storage path to `/webroot/storage`.
+
+> [!TIP]
+> For Laravel, Laravel Octane, WordPress, Craft CMS, Drupal, and Bedrock, the
+> [Automatic Persistent Storage](../storage/automatic-persistent-storage.md)
+> setting creates these links on each deploy without a hook. It runs after
+> `before.deploy` and replaces any links your hook made at the same paths.
 
 ## Laravel
 

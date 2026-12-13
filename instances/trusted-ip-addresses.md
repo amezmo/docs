@@ -10,6 +10,6 @@ When disabling SSH, all your trusted IP addresses will be deleted.
 
 To set trusted IP addresses, navigate to Overview > SSH > Edit trusted IPs
 
-![Edit trusted IP address](https://s3.us-east-2.amazonaws.com/static.amezmo.net/ssh-trusted-ips.png){.img-enlargable}
+![Application Overview tab with the SSH options menu open on Edit trusted IPs.](https://cdn2.amezmo.net/assets/docs/ssh-trusted-ips.png){width=2304 height=1440}
 
 

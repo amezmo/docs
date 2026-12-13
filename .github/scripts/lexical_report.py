@@ -91,7 +91,7 @@ STRIP = [
     (re.compile(r"(`+)[^\n]*?\1"), " "),                   # inline code
     (re.compile(r"<!--.*?-->", re.S), " "),
     (re.compile(r"<[^>]+>"), " "),                         # HTML tags
-    (re.compile(r"\{[^}\n]*\}"), " "),                     # {title=...}, {.img-enlargable}
+    (re.compile(r"\{[^}\n]*\}"), " "),                     # {title=...}, {width=... height=...}
     (re.compile(r"!?\[([^\]]*)\]\([^)]*\)"), r"\1"),       # links and images: keep text
     (re.compile(r"https?://\S+"), " "),
     (re.compile(r"\[![A-Z]+\]"), " "),                     # > [!NOTE] markers

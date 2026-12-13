@@ -21,7 +21,7 @@ $ ssh -i <path to your private key> -p $PORT deployer@$DOMAIN.lb2.amezmo.co
 ## SFTP Command
 
 Transfer files to and from your instance over SSH File Transfer Protocol
-(<abbr title="SSH File Transfer Protocol">SFTP</abbr>).
+(SFTP).
 
 {title="SFTP command"}
 ```bash
@@ -55,4 +55,5 @@ key.
 ## See Also
 
 - [SSH troubleshooting](ssh-troubleshooting.md)
+- [PHP on the command line](../php/command-line.md)
 - [Remote MySQL access with SSH](../databases/ssh.md)

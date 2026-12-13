@@ -93,8 +93,12 @@ The type is a label for the changes under it, so it wants markup that says so. A
 
 Pages are rendered by the site's **league/commonmark** parser (configured in the amezmo.com dashboard app at `app/Http/Docs/Controllers/DocsController.php`), not a generic GFM renderer. Beyond GFM, the docs depend on two extensions that must stay enabled:
 
-- **`AttributesExtension`** — the `{.img-enlargable}` on images (enables the click-to-enlarge lightbox) and the `{title="..."}` code-block captions.
+- **`AttributesExtension`**: the `{width=W height=H}` on screenshots and the `{title="..."}` code-block captions.
 - **`DescriptionListExtension`** — definition lists written as a term line followed by a `: definition` line (used in `databases/index.md`, `cron/index.md`, `environments/trusted-ip-addresses.md`).
+
+## Screenshots
+
+Screenshots live in the dashboard repo, not here: each one is a PNG and an AVIF of the same name under `public/assets/docs/`. A page names a screenshot by its production URL, `https://cdn2.amezmo.net/assets/docs/<name>.png`, and the dashboard serves it from whichever CDN serves that release, so the dev box shows its own copies. A page references the PNG with its intrinsic size, `![alt](https://cdn2.amezmo.net/assets/docs/<name>.png){width=W height=H}`, and the dashboard's `App\Http\Docs\Markdown\DocsImageRenderer` wraps it in a `<picture>` with the AVIF as its source. The width and height reserve the space before the image loads, so a link to a heading below it lands in the right place. Screenshots are plain images with no click-to-enlarge. Alt text describes what the screenshot shows, never an action. `check_image_alt.py` enforces the alt text form and forbids a title; see Validation below. `docs/docs-image-formats.md` in the dashboard repo has the encoding commands, and the dashboard's docs-content tests fail when a page names a screenshot that has no PNG or AVIF there.
 
 The `{{< section >}}` directive is expanded by the dashboard app's `App\Markdown\SectionIndexExpander`, which the docs controllers add to the environment per page. A dashboard build without it renders the directive as literal text.
 
@@ -108,6 +112,7 @@ CI runs `.github/workflows/docs-lint.yml` on every PR and on every push to `mast
 - Reciprocal backlinks: `python3 .github/scripts/check_backlinks.py` (warn-only)
 - Spelling: `codespell --config .codespellrc`
 - Images use absolute URLs: `python3 .github/scripts/check_image_paths.py`
+- Image alt text and titles: `python3 .github/scripts/check_image_alt.py` (fails the build; the rules are in its docstring)
 - Lexical report: `python3 .github/scripts/lexical_report.py` (report-only). Counts function words and content words in the prose and prints lexical density, the top words of each kind, and the function-word share per section. The function-word list lives in the script. In CI it also reports auxiliary and lexical verb distributions using spaCy, installed into a virtual environment from a hashed lock. Edit the top-level pins in `.github/scripts/lexical-requirements.in`, then regenerate `.github/scripts/lexical-requirements.txt` with the `uv pip compile` command at its top. CI fails if the two drift (`check_lexical_lock.py`). Locally, without spaCy, the verb sections are skipped. Pass file paths to report on those files instead of the published pages; CI does this for `README.md`, which the default run excludes.
 
 **Internal links are reciprocal.** If a content page links to another content page, the target should link back with a contextual link. Index and landing pages (`index.md`) are exempt, since their nav is one-directional by design.

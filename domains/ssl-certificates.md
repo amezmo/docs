@@ -4,7 +4,8 @@ Amezmo issues a free SSL certificate for each domain after it validates. See
 [Domain names](index.md) for how validation works. Once your domain validates,
 Amezmo requests a certificate from Let's Encrypt and renews it automatically for
 as long as the domain stays on your instance. If you delete the domain, the
-certificate stops renewing.
+certificate stops renewing. Amezmo also deletes a domain that
+[no longer points at your instance](moved-domains.md).
 
 ## When a Certificate Won't Issue
 

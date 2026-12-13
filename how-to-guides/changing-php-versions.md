@@ -1,22 +1,25 @@
-# Changing PHP versions
+# Changing PHP Versions
 
-Switching [PHP versions](../php/index.md), or upgrading to a new version can be done without launching a new instance. Although you may switch
-PHP versions at anytime, a few minutes of downtime is possible. Planning for the change should be considered. Changing the
-PHP version restarts the instance.
+You can switch an environment to another [PHP version](../php/versions.md)
+without launching a new instance. Before you switch, read
+[what the change does to a running environment](../php/versions.md#changing-the-version),
+and work through [Upgrading PHP](../php/upgrading.md).
 
-## How to change the PHP version
+## How to Change the PHP Version
 
 1. Open the [Amezmo dashboard](/sites)
 2. Choose the name of the application
-3. Above the horizontal tab navigation menu, click the Production **or** Staging tab.
+3. Above the horizontal tab navigation menu, click the Production **or**
+   Staging tab.
 4. In the horizontal tab navigation menu, choose the **Overview** tab.
-5. Scroll down to the **Application settings** section
-6. At the top right, click the more options menu (**⋯**), then **Change PHP version**
+5. Scroll down to the **Application details** section
+6. At the top right, click the more options menu (**...**), then
+   **Change PHP version**
 7. Choose a PHP version
 8. Click "Change PHP version"
 
-![Change PHP version dialog with the PHP version selector](https://s3.us-east-2.amazonaws.com/static.amezmo.net/change-php-version.png){.img-enlargable}
+![Change PHP version dialog with the PHP version selector.](https://cdn2.amezmo.net/assets/docs/change-php-version.png){width=1234 height=912}
 
+## See Also
 
-## See also
-[PHP](../php/index.md)
+- [PHP](../php/index.md)

@@ -20,12 +20,12 @@ available after you launch it. See below for an example host name.
 This screenshot highlights the Solr host which gets generated after your instance is launched.
 The Solr host value exist only after the instance is created.
 
-![Amezmo dashboard Application Details panel with the generated SOLR_HOST value highlighted](https://s3.us-east-2.amazonaws.com/static.amezmo.net/app-details-solr-host.png){.img-enlargable}
+![Amezmo dashboard Application Details panel with the generated SOLR_HOST value highlighted.](https://cdn2.amezmo.net/assets/docs/app-details-solr-host.png){width=2376 height=1392}
 
 To view your automatic dotenv variable set for Solr, see the screenshot below. This example shows
 which variable set Amezmo generates.
 
-![dotenv file listing the Solr variables Amezmo generates automatically](https://s3.us-east-2.amazonaws.com/static.amezmo.net/solr-dotenv-vars.png){.img-enlargable}
+![Environment configuration editor listing the Solr variables Amezmo generates.](https://cdn2.amezmo.net/assets/docs/solr-dotenv-vars.png){width=2456 height=1170}
 
 Currently there is no mechanism to upload a Solr
 `configset` to Amezmo.

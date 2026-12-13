@@ -1,9 +1,9 @@
-# Deleting an application
+# Deleting an Application
 
 You can delete your Amezmo [instance](../instances/index.md) when you no longer need it. In the UI, the term "terminate" is used. Once
 you've terminated your application, you will no longer be charged for it. [Terminating an application](../instances/terminating.md) is permanent.
 
-## How to delete an application
+## How to Delete an Application
 
 You can terminate an application using the Amezmo dashboard. **To terminate an application**:
 

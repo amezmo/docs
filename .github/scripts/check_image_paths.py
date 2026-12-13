@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Verify that every Markdown image references an absolute http(s) URL.
 
-Docs images are served from object storage (static.amezmo.net), not from the
-repo. A bare or local path -- e.g. ![x](/assets/foo.png), a relative path, or a
+Docs screenshots are served from the dashboard app's CDN
+(https://cdn2.amezmo.net/assets/docs/), not from this repo. A bare or local path -- e.g. ![x](/assets/foo.png), a relative path, or a
 raw <img src="/assets/..."> -- won't resolve on the published site, so this gate
 rejects any image whose URL is not an absolute http(s):// URL.
 
@@ -59,7 +59,7 @@ def main():
         print(f"Found {len(violations)} image reference(s) using a bare/local path.")
         print(
             "Images must use an absolute https URL "
-            "(e.g. https://s3.us-east-2.amazonaws.com/static.amezmo.net/<file>)."
+            "(e.g. https://cdn2.amezmo.net/assets/docs/<file>.png)."
         )
         for rel, lineno, url in violations:
             print(f"  {rel}:{lineno}  ->  {url}")

@@ -11,8 +11,12 @@ and it's located under `/webroot/$stagingRootDirectory/storage`.
 To find the value of `$stagingRootDirectory`, search for "Storage directory"
 under your Git tab in the Amezmo Dashboard
 
-To automatically link a deployment your persistent storage directory, see
-[Setting up the storage directory](../how-to-guides/setting-up-the-storage-directory.md).
+To link each deployment to your persistent storage directory automatically,
+turn on
+[Automatic Persistent Storage](../storage/automatic-persistent-storage.md).
+For an application type it doesn't cover, link the directory from a hook as
+[Setting up the storage directory](../how-to-guides/setting-up-the-storage-directory.md)
+describes.
 
 ## Directory layout
 
@@ -39,69 +43,6 @@ The `/webroot/storage/public` is created for [public file uploads](public-direct
 this directory can be accessible from your domain by creating a symbolic link
 from  `/webroot/storage/public` to `/webroot/current/public`.
 See the [public directory documentation](public-directory.md) for more details.
-
-When uploading files from your PHP app, the default owner and group is `www-data`. At this time,
-Amezmo has chosen not to modify the default PHP FastCGI Process Manager (<abbr title="FastCGI Process Manager">FPM</abbr>) configuration in an effort to run
-the FPM daemon as a non-shell capable access user. We recommend the following file system permissions when
-writing and uploading new files to your instance.
-
-## Recommend file permissions settings
-
-The following permission configuration is Amezmo's recommendation for PHP applications hosted on Amezmo. Note that
-the example shows a Laravel based configuration array, but these permissions are not specific to Laravel. Any PHP
-application hosted on Amezmo should use these permissions and settings.
-
-This file is located at `app/config/filesystems.php`.
-
-<details>
-<summary>Recommended <code>filesystems.php</code> configuration</summary>
-
-{title="app/config/filesystems.php"}
-```php
-return [
-    // Other code omitted
-    'default' => 'public',
-    'disks' => [
-        'local' => [
-            'driver' => 'local',
-            'root' => '/webroot/storage',
-            'permissions' => [
-                'file' => [
-                    'public' => 0664,
-                    'private' => 0664,
-                ],
-                'dir' => [
-                    'public' => 0700,
-                    'private' => 0700,
-                ],
-            ],
-        ],
-
-        'public' => [
-            'driver' => 'local',
-            'root' => '/webroot/storage/public',
-            'url' => env('APP_URL').'/storage',
-            'visibility' => 'public',
-            'permissions' => [
-                'file' => [
-                    'public' => 0664,
-                    'private' => 0664,
-                ],
-                'dir' => [
-                    'public' => 0700,
-                    'private' => 0700,
-                ],
-            ],
-        ],
-    ],
-];
-```
-
-</details>
-
-The above permissions provide expected behavior across all application areas.
-With the above file permissions, your deployment hooks may read and write existing and
-new files and your workers may read and write existing and new files.
 
 ## Resources
 

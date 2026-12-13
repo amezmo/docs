@@ -3,16 +3,17 @@
 When you connect your Git repo, you can have Amezmo install your Composer
 packages on every deployment. With this option on, Amezmo checks the top level
 directory of your repository for a ``composer.json`` file. If it finds one, it
-runs ``composer install``, then dumps an optimized autoloader:
+installs your packages without the development dependencies:
 
 ```bash
-$ composer --no-dev --no-ansi --no-interaction --optimize dump-autoload
+$ composer --no-ansi --no-progress --no-interaction --no-dev install
 ```
 
-Composer 1.x runs these commands by default. You can
-[change the default Composer version](../how-to-guides/change-default-composer-version.md)
-per environment. See [Composer](../php/composer.md) for the difference between
-``composer`` and ``composer2``.
+If the install fails, the deployment fails.
+[PHP troubleshooting](../php/troubleshooting.md#composer-fails-during-a-deployment)
+covers the common causes. See [Composer](../php/composer.md) for the Composer
+release on your instance, how to optimize the autoloader, and how to run
+Composer yourself.
 
 Next, Amezmo checks for an ``artisan`` file in the root directory. If it finds
 one, it runs your database migrations:
@@ -32,6 +33,5 @@ command for you, so caching commands like ``config:cache``, ``route:cache``, or
 
 ## How-to Guides
 
-- [Change the default Composer version](../how-to-guides/change-default-composer-version.md)
 - [Enable or disable automatic Composer installs](../how-to-guides/disable-automatic-composer-installs.md)
 - [Disable automatic Laravel migrations](../how-to-guides/disable-automatic-laravel-migrations.md)

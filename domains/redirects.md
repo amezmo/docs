@@ -29,3 +29,5 @@ from the same menu.
   example.net can't redirect back to example.com.
 - A domain that is a redirect target can't be deleted while the redirect exists.
   Remove the redirect first.
+- When Amezmo deletes a [domain moved off Amezmo](moved-domains.md), it also
+  deletes the redirects from and to that domain.

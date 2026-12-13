@@ -16,8 +16,7 @@ By creating a symbolic link from a directory inside your public document root in
 [Learn more about persistent storage](storage.md).
 
 Amezmo creates this directory for you at instance launch time and you are encouraged to use it as the persistent public
-storage area for your app. Amezmo has tested a set of
-[recommended file permissions](storage.md)
+storage area for your app.
 
 
 ## Public directory symbolic link
