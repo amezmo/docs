@@ -20,6 +20,15 @@ Click the blue "Upgrade/Downgrade Instance"  button, and your instance will be q
 
 ![Instance resize dialog showing the new charges and the Confirm button.](https://cdn2.amezmo.net/assets/docs/ConfirmUpgrade.png){width=1902 height=986}
 
+## PHP Limits and the Instance Type
+
+For a PHP application, some limits follow the instance type.
+[PHP-FPM workers](../php/php-fpm.md) and
+[PHP settings](../php/settings.md#values-that-follow-your-instance-type)
+say which ones. If requests fail with a memory error,
+[PHP troubleshooting](../php/troubleshooting.md#allowed-memory-size-exhausted)
+covers what to try before you scale.
+
 ## FAQ
 
 ### Will I Be Charged for Upgrading?

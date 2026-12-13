@@ -1,27 +1,50 @@
 # Composer
 
-Amezmo installs both Composer 1.x and Composer 2.x on every PHP instance.
-Composer 1.x is the ``composer`` command, and Composer 2.x is the ``composer2``
-command. Use either one in [deployment hooks](../deployments/hooks/index.md) or
-over [SSH](../instances/ssh.md).
+Every PHP instance has Composer 2 installed as the ``composer`` command. Use
+it in [deployment hooks](../deployments/hooks/index.md) or over
+[SSH](../instances/ssh.md).
 
-## The Default Version
+The installed release is from the Composer 2.2 long-term support line.
+Commands that Composer added after 2.2, such as ``composer audit``, aren't
+available. To see the exact release, use the
+[inspection commands](command-line.md#inspecting-your-instance).
 
-New instances default to Composer 1, so ``composer`` runs version 1 until you
-change the default. To switch an environment to Composer 2, open the Deployments
-tab, then Settings, then the Composer packages settings, and choose version 2.
-After that, automatic deployments use ``composer2``, and you don't need SSH to
-make the change. See
-[Change the default Composer version](../how-to-guides/change-default-composer-version.md).
+Composer resolves and checks packages against the environment's
+[PHP version](versions.md).
 
 ## Composer on Deploy
 
-When automatic Composer installs are on and your repo has a ``composer.json``,
-each deployment runs ``composer install`` with the default version you chose,
-then dumps an optimized autoloader. See
-[Automatic Composer package management](../deployments/automatic-composer-installs.md).
+A deployment can install your packages for you.
+[Automatic Composer package management](../deployments/automatic-composer-installs.md)
+has the command it runs and what happens when the install fails. For the
+failures you are most likely to see, go to
+[PHP troubleshooting](troubleshooting.md#composer-fails-during-a-deployment).
+
+Commit your ``composer.lock`` file. The install reads it, so every deployment
+gets the versions you tested.
+
+## Optimizing the Autoloader
+
+The command a deployment runs doesn't optimize the autoloader. To get an
+optimized class map on every install, set it in ``composer.json``:
+
+{title="composer.json"}
+```json
+{
+    "config": {
+        "optimize-autoloader": true
+    }
+}
+```
+
+## Running Composer Yourself
+
+To control the install, turn automatic installs off and run Composer from a
+deployment hook. See
+[Installing Composer and NPM dependencies](../deployments/dependencies.md).
+The hook [environment variables](../deployments/hooks/index.md#environment-variables)
+include the one that sets Composer's memory limit.
 
 ## How-to Guides
 
-- [Change the default Composer version](../how-to-guides/change-default-composer-version.md)
 - [Enable or disable automatic Composer installs](../how-to-guides/disable-automatic-composer-installs.md)

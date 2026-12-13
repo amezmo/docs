@@ -1,9 +1,13 @@
-# Changing the default Composer version
+# Changing the Default Composer Version
+
+> [!WARNING]
+> This page is outdated, and the version setting it describes no longer
+> applies. See [Composer](../php/composer.md) for the current behavior.
 
 You can change the default [Composer](../php/composer.md) version that is used for
 your automatic deployments.
 
-## How to change the default Composer version
+## How to Change the Default Composer Version
 
 1. Open the [Amezmo dashboard](/sites)
 2. Choose the name of the application.

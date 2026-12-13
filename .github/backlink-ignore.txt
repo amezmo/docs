@@ -109,3 +109,8 @@
 /docs/billing/credits -> /docs/support
 /docs/deployments/directories -> /docs/storage
 /docs/storage -> /docs/how-to-guides/setting-up-the-storage-directory
+
+# The Composer version how-to is outdated and kept for its URL. Its callout
+# points readers at the current pages, which don't link back to it.
+/docs/how-to-guides/change-default-composer-version -> /docs/php/composer
+/docs/how-to-guides/change-default-composer-version -> /docs/deployments/automatic-composer-installs

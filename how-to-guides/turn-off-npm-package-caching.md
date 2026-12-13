@@ -1,10 +1,10 @@
-# Turn off NPM package caching
+# Turn Off NPM Package Caching
 
 You can disable [NPM package caching](../npm/package-caching.md) if you're running into problems
 with symbolic links, or for other reasons such as wanting to ensure that `node_modules` is built from
 scratch on every deployment.
 
-## Disable NPM package caching
+## Disable NPM Package Caching
 
 1. Open the [Amezmo dashboard](/sites)
 2. Choose the name of the application.

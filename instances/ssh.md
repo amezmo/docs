@@ -55,4 +55,5 @@ key.
 ## See Also
 
 - [SSH troubleshooting](ssh-troubleshooting.md)
+- [PHP on the command line](../php/command-line.md)
 - [Remote MySQL access with SSH](../databases/ssh.md)

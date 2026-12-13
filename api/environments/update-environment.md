@@ -25,7 +25,8 @@ and stores it in the `newrelic.ini` PHP configuration file. You can read the
 stored value with `php --ri newrelic | grep newrelic.license`.
 
 Amezmo supports New Relic only on Advanced instances. See
-[instance types](../instances/list-instance-types.md).
+[instance types](../instances/list-instance-types.md) and
+[New Relic](../../php/extensions.md#new-relic).
 
 When you set `ssh_enabled` to `false`, Amezmo resets `trusted_ssh_ips` to an
 empty array.

@@ -1,10 +1,10 @@
-# Creating ZIP files for API deployments
+# Creating ZIP Files for API Deployments
 
 You can deploy your application via the Amezmo API using an archive file such as ZIP. In this guide, you will
 create a ZIP file for [API deployments](../api/deployments/post.md). The specific command allows
 the ZIP file to be created without a parent directory.
 
-## Create a ZIP file from the command line
+## Create a ZIP File from the Command Line
 
 This command **includes** hidden files such as `.git`
 
@@ -14,7 +14,7 @@ This command **includes** hidden files such as `.git`
     zip --recurse-paths ../my-application.zip .
 ```
 
-## Create a ZIP file from the command line excluding the Git directory
+## Create a ZIP File from the Command Line Excluding the Git Directory
 
 {title="Create a ZIP excluding the .git directory"}
 ```bash
@@ -22,5 +22,5 @@ This command **includes** hidden files such as `.git`
     zip -x \*.git\* --recurse-paths ../my-application.zip .
 ```
 
-## See also
+## See Also
 - [Amezmo API Docs](../api/index.md)

@@ -1,8 +1,8 @@
-# Turn off Automatic Composer package installations
+# Turn Off Automatic Composer Package Installations
 
 You can disable [automatic Composer installations](../deployments/automatic-composer-installs.md) if you'd like more control over installing Composer packages.
 
-## How to disable automatic Composer installations
+## How to Disable Automatic Composer Installations
 1. Open the [Amezmo dashboard](/sites)
 2. Choose the name of the application.
 3. Above the horizontal tab navigation menu, click the Production **or** Staging tab.

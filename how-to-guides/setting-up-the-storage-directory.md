@@ -1,4 +1,4 @@
-# Setting up the storage directory
+# Setting Up the Storage Directory
 
 {.lead}
 The **persistent storage directory** holds files that must survive deployments,
